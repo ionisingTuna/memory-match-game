@@ -9,3 +9,23 @@ Nine objects are hidden under a grid of boxes. Watch where they are before the b
 1. Install Solar2D (free) from <https://solar2d.com/>.
 2. Open the Solar2D Simulator and choose **Open Project...**.
 3. Select this folder's `main.lua`. The game runs immediately.
+
+## Run the tests
+
+With Lua 5.1 installed, run these commands from the repository root:
+
+```sh
+luac5.1 -p main.lua config.lua build.settings tests/game_test.lua
+lua5.1 tests/game_test.lua
+```
+
+The tests exercise `main.lua` with stand-ins for Solar2D display objects, taps,
+and timers. They do not check rendering or builds on a device. GitHub Actions
+runs the same checks on pull requests and pushes to `main`.
+
+## Licence
+
+The original code and documentation are available under the [MIT License](LICENSE).
+That licence does not cover the sprite images (`box.png`, `circle.png`,
+`square.png`, and `triangle.png`), whose reuse terms have not been verified.
+Solar2D is separate and remains under its own licence.
