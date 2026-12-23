@@ -29,3 +29,23 @@ The original code and documentation are available under the [MIT License](LICENS
 That licence does not cover the sprite images (`box.png`, `circle.png`,
 `square.png`, and `triangle.png`), whose reuse terms have not been verified.
 Solar2D is separate and remains under its own licence.
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A["Solar2D starts main.lua"] --> B["Build the card grid and display the HUD"]
+    C["Player taps a card"] --> D["Reveal and compare cards"]
+    B --> D
+    D --> E["Update the board and outcome"]
+    E -->|"Restart"| B
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    A["Install Solar2D Simulator"] --> B["Open main.lua in the simulator"]
+    C["Lua 5.1 for checks"] --> D["luac5.1 -p for syntax"]
+    C --> E["lua5.1 tests/game_test.lua"]
+```
