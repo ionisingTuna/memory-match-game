@@ -4,6 +4,12 @@ A tiny memory game for iOS and Android, built with [Solar2D](https://solar2d.com
 
 Nine objects are hidden under a grid of boxes. Watch where they are before the boxes cascade over them, then tap the boxes to reveal what is held within. Avoid the empty boxes: three wrong reveals and you lose. Find all nine objects to clear the board and build a streak. Double-tap to restart.
 
+## Screenshots
+
+![Memory Match showing all 25 covered tiles, with nine objects and three chances left](./covered-board.png)
+
+The original game screenshot shows the covered board at the start of a round.
+
 ## Run it in the simulator
 
 1. Install Solar2D (free) from <https://solar2d.com/>.
